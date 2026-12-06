@@ -22,6 +22,10 @@ body {
    background-color: var(--color-background);
 }
 
+article{
+   margin-top: 30px;
+}
+
 .page-header {
    background-color: var(--color-section);
    padding: 10px 30px;
@@ -113,13 +117,18 @@ body {
    color: crimson;
 }
 
+.succed{
+   font-size: 1rem;
+   color: green;
+}
+
 .nav--centered{
    display: flex;
    justify-content: center;
    align-items: center;
 }
 
-.user-card {
+.card {
    display: flex;
    flex-direction: column;
    align-items: center;
@@ -133,7 +142,7 @@ body {
       color: var(--color-secondary-accent);
    }
 
-   .user-card__info {
+   .card__info {
       color: var(--color-light-font);
    }
 }
