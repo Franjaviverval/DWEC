@@ -113,6 +113,12 @@ body {
    color: crimson;
 }
 
+.nav--centered{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
 .user-card {
    display: flex;
    flex-direction: column;
